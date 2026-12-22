@@ -1,0 +1,5 @@
+# Classify PHP source files as PHP.
+*.php linguist-language=PHP
+
+# This entry page contains plain HTML, not PHP or Hack.
+front/index.php linguist-language=HTML
