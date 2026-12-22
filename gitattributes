@@ -1,0 +1,3 @@
+# Force GitHub Linguist to classify PHP source files as PHP.
+# This removes accidental Hack classification from the repository language bar.
+*.php linguist-language=PHP
